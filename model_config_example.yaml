@@ -1,0 +1,8 @@
+# Use Open AI with key
+# provider: autogen_ext.models.openai.AzureOpenAIChatCompletionClient
+# config:
+- model: gpt-4o-mini
+  api_type: azure
+  api_key: "<REPLACE_WITH_AZURE_OPENAI_KEY>"
+  base_url: "https://<your-resource-name>.openai.azure.com/"
+  api_version: "2024-12-01-preview"

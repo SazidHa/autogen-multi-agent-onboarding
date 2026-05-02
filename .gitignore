@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+model_config.yml
+OAI_CONFIG_LIST.yml
+.env
